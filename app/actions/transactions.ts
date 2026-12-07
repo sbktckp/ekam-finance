@@ -120,7 +120,7 @@ export async function updateTransaction(id: string, formData: FormData): Promise
     if (acc) {
       const currentBalance = Number(acc.balance)
 
-      // For expenses, a larger amount means MORE money leaves the account —
+      // For expenses, a larger amount means MORE money leaves the account,
       // guard against pushing the balance negative.
       if (old.type === 'expense') {
         const increase = newAmount - oldAmount

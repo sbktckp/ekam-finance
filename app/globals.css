@@ -115,7 +115,7 @@
 /* Modal panels animate in */
 .dk .rounded-t-3xl, .dk .rounded-2xl.shadow-2xl { animation: scaleIn 0.25s cubic-bezier(0.16,1,0.3,1) both; }
 
-/* Sidebar nav links — smoother hover */
+/* Sidebar nav links: smoother hover */
 .dk nav a, .dk aside a { transition: background-color 0.18s, color 0.18s, transform 0.18s; }
 
 /* Row transitions everywhere */

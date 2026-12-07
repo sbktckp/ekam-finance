@@ -1,7 +1,7 @@
 'use client'
 
 /* ──────────────────────────────────────────────────────────────────────────
-   Ekam Finance — landing page
+   Ekam Finance: landing page
    A single scroll journey. A fixed WebGL particle cloud morphs through:
    chaos → ₹ → growth arrow → wallet → Ekam logo, while copy sections
    scroll over it. Emerald core + gold accents on black.
@@ -193,7 +193,7 @@ const VERT = /* glsl */`
     float w4 = max(0.0, 1.0 - abs(q - 4.0));
     vec3 pos = t0 * w0 + t1 * w1 + t2 * w2 + t3 * w3 + t4 * w4;
 
-    // chaos wobble — strongest at stage 0, fades as form resolves
+    // chaos wobble: strongest at stage 0, fades as form resolves
     float chaosAmp = mix(0.15, 0.02, clamp(q, 0.0, 1.0));
     float t = uTime * 0.6 + aSeed * 6.2831;
     pos += vec3(
@@ -267,7 +267,7 @@ function ParticleField({ progressRef }: { progressRef: React.MutableRefObject<nu
     try {
       renderer = new THREE.WebGLRenderer({ antialias: false, alpha: true, powerPreference: 'high-performance' })
     } catch {
-      return // no WebGL — CSS fallback bg remains
+      return // no WebGL: CSS fallback bg remains
     }
 
     const isMobile = window.matchMedia('(max-width: 768px)').matches
@@ -555,7 +555,7 @@ export default function LandingPage() {
         </div>
       </header>
 
-      {/* Stage 0 — chaos */}
+      {/* Stage 0: chaos */}
       <section className="relative min-h-[100svh] flex items-center px-5 sm:px-6" style={{ zIndex: 2 }}>
         <div className="stage-copy max-w-6xl mx-auto w-full">
           <div className="max-w-xl">
@@ -593,7 +593,7 @@ export default function LandingPage() {
         </div>
       </section>
 
-      {/* Stage 1 — ₹ : every rupee tracked */}
+      {/* Stage 1: ₹ : every rupee tracked */}
       <Stage align="right" kicker="Every rupee, accounted" title={<>Eight tools.<br />One tab.</>}>
         <p className="text-base leading-relaxed mb-5" style={{ color: 'rgba(255,255,255,0.45)' }}>
           Everything your money touches, tracked in one place. No tab hopping, no spreadsheets.
@@ -617,7 +617,7 @@ export default function LandingPage() {
         </div>
       </Stage>
 
-      {/* Stage 2 — arrow : growth */}
+      {/* Stage 2: arrow : growth */}
       <Stage align="left" kicker="Built for India" title={<>INR first.<br />April tax year.<br />Kolkata timezone.</>}>
         <p className="text-base leading-relaxed mb-6" style={{ color: 'rgba(255,255,255,0.45)' }}>
           Not a US app retrofitted for India. Every default was chosen for how Indians actually manage money.
@@ -632,7 +632,7 @@ export default function LandingPage() {
         </div>
       </Stage>
 
-      {/* Stage 3 — wallet : everything handled */}
+      {/* Stage 3: wallet : everything handled */}
       <Stage align="right" kicker="Yours, always" title={<>Budgets, bills,<br />goals. Handled.</>}>
         <p className="text-base leading-relaxed mb-6" style={{ color: 'rgba(255,255,255,0.45)' }}>
           Set monthly limits, never miss a payment, and save toward what matters. All in one place.
@@ -644,7 +644,7 @@ export default function LandingPage() {
         </div>
       </Stage>
 
-      {/* Stage 4 — logo : CTA */}
+      {/* Stage 4: logo : CTA */}
       <section className="relative min-h-[100svh] flex items-center justify-center px-5 sm:px-6 text-center" style={{ zIndex: 2 }}>
         <div className="stage-copy max-w-xl mx-auto">
           <h2 className="font-black text-white mb-4" style={{ fontSize: 'clamp(30px, 8vw, 56px)', letterSpacing: '-0.025em', lineHeight: 1.1 }}>

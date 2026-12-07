@@ -35,7 +35,7 @@ export function AddTransactionModal({ open, onClose, accounts, categories, budge
   const currency = selectedAccount?.currency ?? 'INR'
   const balance  = selectedAccount?.balance ?? null
 
-  // Show ALL categories matching the current type — same set used in Budget
+  // Show ALL categories matching the current type: same set used in Budget
   const filteredCats = categories.filter(
     c => c.type === txnType || c.type === 'both' || !c.type
   )
@@ -157,7 +157,7 @@ export function AddTransactionModal({ open, onClose, accounts, categories, budge
                   </div>
                 </div>
 
-                {/* Category — ALL categories, scrollable, matches Budget exactly */}
+                {/* Category: ALL categories, scrollable, matches Budget exactly */}
                 {filteredCats.length > 0 && (
                   <div className="space-y-1.5">
                     <div className="flex items-center justify-between">
@@ -169,7 +169,7 @@ export function AddTransactionModal({ open, onClose, accounts, categories, budge
                           className="text-[10px] text-gray-400 hover:text-gray-600 underline">clear</button>
                       )}
                     </div>
-                    {/* Scrollable grid — shows ALL expense categories, same as Budget */}
+                    {/* Scrollable grid: shows ALL expense categories, same as Budget */}
                     <div className="grid grid-cols-4 gap-2 max-h-48 overflow-y-auto pr-0.5">
                       {filteredCats.map(cat => {
                         const limit = budgetByCategory[cat.id]
@@ -197,7 +197,7 @@ export function AddTransactionModal({ open, onClose, accounts, categories, budge
                   </div>
                 )}
 
-                {/* Category budget warning — non-blocking */}
+                {/* Category budget warning: non-blocking */}
                 {isExpense && selectedCat && catLimit !== undefined && (
                   <div className={cn(
                     'flex items-start gap-2 px-3 py-2.5 rounded-xl border',

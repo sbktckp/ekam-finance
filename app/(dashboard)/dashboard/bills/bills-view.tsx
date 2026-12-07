@@ -356,7 +356,7 @@ export function BillsView({ bills, categories, accounts }: { bills: Bill[]; cate
                         <div className="flex items-center gap-1.5">
                           {(isOverdue || isDueSoon) && <AlertCircle className={`w-3.5 h-3.5 ${isOverdue ? 'text-red-400' : 'text-amber-400'}`} />}
                           <span className={`text-xs font-semibold ${isOverdue ? 'text-red-500' : isDueSoon ? 'text-amber-500' : 'text-gray-500'}`}>
-                            {daysLeft === null ? '—' : isOverdue ? `${Math.abs(daysLeft)}d overdue` : daysLeft === 0 ? 'Today' : `${daysLeft}d`}
+                            {daysLeft === null ? '-' : isOverdue ? `${Math.abs(daysLeft)}d overdue` : daysLeft === 0 ? 'Today' : `${daysLeft}d`}
                           </span>
                         </div>
                       </td>

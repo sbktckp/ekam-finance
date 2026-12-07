@@ -304,7 +304,7 @@ export function GoalsView({ goals, accounts }: { goals: Goal[]; accounts: Accoun
           <div ref={listRef} className="space-y-6">
             {active.length > 0 && (
               <div className="space-y-3">
-                <p className="text-[11px] font-bold uppercase tracking-widest" style={{ color: '#10b981' }}>Active — {active.length}</p>
+                <p className="text-[11px] font-bold uppercase tracking-widest" style={{ color: '#10b981' }}>Active · {active.length}</p>
                 <div className="grid sm:grid-cols-2 gap-4">
                   {active.map(g => <GoalCard key={g.id} g={g} onAdd={() => setContributeGoal(g)} onDelete={() => setDelGoal(g)} />)}
                 </div>
@@ -312,7 +312,7 @@ export function GoalsView({ goals, accounts }: { goals: Goal[]; accounts: Accoun
             )}
             {completed.length > 0 && (
               <div className="space-y-3">
-                <p className="text-[11px] font-bold uppercase tracking-widest" style={{ color: 'rgba(148,163,184,0.7)' }}>Completed — {completed.length}</p>
+                <p className="text-[11px] font-bold uppercase tracking-widest" style={{ color: 'rgba(148,163,184,0.7)' }}>Completed · {completed.length}</p>
                 <div className="grid sm:grid-cols-2 gap-4">
                   {completed.map(g => <GoalCard key={g.id} g={g} onAdd={() => setContributeGoal(g)} onDelete={() => setDelGoal(g)} />)}
                 </div>

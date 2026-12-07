@@ -11,7 +11,6 @@
   <img src="https://img.shields.io/badge/Deployed_on-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
 </p>
 
-<p align="center"><a href="https://ekam-finance.vercel.app"><b>ekam-finance.vercel.app</b></a></p>
 
 ---
 

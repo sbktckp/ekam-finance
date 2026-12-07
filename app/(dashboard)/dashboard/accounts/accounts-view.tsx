@@ -156,7 +156,7 @@ function DeleteModal({ acc, open, onClose, onSuccess }: { acc: Account; open: bo
           <div className="w-10 h-10 rounded-full bg-red-50 flex items-center justify-center flex-shrink-0"><AlertTriangle className="w-5 h-5 text-red-500" /></div>
           <div>
             <p className="text-sm font-bold text-gray-900">Delete &quot;{acc.name}&quot;?</p>
-            <p className="text-xs text-gray-400 mt-1">Accounts with transactions can&apos;t be deleted — remove or reassign those first.</p>
+            <p className="text-xs text-gray-400 mt-1">Accounts with transactions can&apos;t be deleted: remove or reassign those first.</p>
           </div>
         </div>
         {error && <p className="text-xs text-red-500 bg-red-50 px-3 py-2 rounded-lg mb-3">{error}</p>}

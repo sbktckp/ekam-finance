@@ -197,7 +197,7 @@ export function TransactionsView({ transactions, accounts, categories, budgetByC
   }, [filtered])
 
   // The default month is not a "filter" the user applied, so it doesn't count
-  // toward the badge — otherwise the page would always look pre-filtered.
+  // toward the badge: otherwise the page would always look pre-filtered.
   const activeFilters = [
     fType !== 'all',
     !!fCategoryId,
@@ -414,7 +414,7 @@ export function TransactionsView({ transactions, accounts, categories, budgetByC
                                 style={{ background: `${cat.color}1f`, color: '#e2e8f0', border: `1px solid ${cat.color}33` }}>
                                 {cat.icon} {cat.name}
                               </span>
-                            ) : <span className="text-xs" style={{ color: 'rgba(148,163,184,0.45)' }}>—</span>}
+                            ) : <span className="text-xs" style={{ color: 'rgba(148,163,184,0.45)' }}>-</span>}
                           </td>
                           <td className="px-3 sm:px-6 py-4 hidden md:table-cell align-top">
                             {acc ? (
@@ -423,7 +423,7 @@ export function TransactionsView({ transactions, accounts, categories, budgetByC
                                 <span className="w-1.5 h-1.5 rounded-full flex-shrink-0" style={{ background: acc.color }} />
                                 {acc.name}
                               </span>
-                            ) : <span className="text-xs" style={{ color: 'rgba(148,163,184,0.45)' }}>—</span>}
+                            ) : <span className="text-xs" style={{ color: 'rgba(148,163,184,0.45)' }}>-</span>}
                           </td>
                           <td className="px-3 sm:px-6 py-4 text-right align-top">
                             <span className="text-sm font-black whitespace-nowrap" style={{ color: income ? '#34d399' : '#fb7185' }}>

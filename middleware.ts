@@ -9,12 +9,12 @@ export async function middleware(request: NextRequest) {
   const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL
   const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
 
-  // If env vars are missing/misconfigured, don't crash the whole site —
+  // If env vars are missing/misconfigured, don't crash the whole site,
   // log it server-side and let the request through unauthenticated.
   // (Client-side auth calls will still surface a clear error to the user.)
   if (!supabaseUrl || !supabaseAnonKey) {
     console.error(
-      '[middleware] Missing NEXT_PUBLIC_SUPABASE_URL or NEXT_PUBLIC_SUPABASE_ANON_KEY — skipping auth check.'
+      '[middleware] Missing NEXT_PUBLIC_SUPABASE_URL or NEXT_PUBLIC_SUPABASE_ANON_KEY: skipping auth check.'
     )
     return supabaseResponse
   }
